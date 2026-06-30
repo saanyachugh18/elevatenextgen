@@ -58,6 +58,32 @@ python -m http.server 8000   # then visit http://localhost:8000
 
 > An internet connection is required for the Tailwind CDN and Google Fonts.
 
+## Continuing development on another machine
+
+The project is hosted at <https://github.com/ankushc09/amplify-youth> and deployed
+via GitHub Pages at <https://ankushc09.github.io/amplify-youth/>.
+
+On a new computer (with git installed):
+
+```bash
+git clone https://github.com/ankushc09/amplify-youth.git
+cd amplify-youth
+```
+
+Open `index.html` or run `python -m http.server 8000`. There is nothing to install.
+
+Save and publish your changes (this also auto-updates the live site):
+
+```bash
+git add .
+git commit -m "describe your change"
+git push
+```
+
+You can also simply copy the whole project folder to the other machine and open
+`index.html` — it runs as-is. Include the hidden `.git` folder if you want to keep
+git history and be able to `git push`.
+
 ## Editing content
 
 Page copy is written directly into each `.html` file. The shared navbar, footer,
