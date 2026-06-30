@@ -1,0 +1,317 @@
+/* ----------------------------------------------------------------------------
+   Amplify Youth — Design System (static build)
+   Periwinkle (primary) · Coral (accent) · Sage (support) · Gold (highlight)
+   on a soft off-white canvas. Headlines in Playfair Display, body in DM Sans.
+
+   These are the component/base styles that the original Tailwind v4 build kept
+   in @layer base / @layer components. They are written here as plain CSS so the
+   site works as static HTML alongside the Tailwind Play CDN utilities.
+---------------------------------------------------------------------------- */
+
+:root {
+  --color-periwinkle-100: #e6e8f9;
+  --color-periwinkle-200: #ccd0f1;
+  --color-periwinkle-400: #8b92e0;
+  --color-periwinkle-500: #7c83db;
+  --color-periwinkle-600: #5f64c4;
+  --color-periwinkle-700: #4c50a3;
+  --color-periwinkle-900: #2f3163;
+  --color-coral-200: #f6cabd;
+  --color-coral-500: #e07a5f;
+  --color-coral-600: #c95f43;
+  --color-cream-50: #fdfbf7;
+  --color-cream-100: #faf6ef;
+  --color-cream-300: #e9dfca;
+  --color-ink-700: #3a3a4a;
+  --color-ink-800: #2b2b38;
+  --shadow-soft: 0 18px 40px -22px rgba(60, 64, 130, 0.45);
+  --shadow-lift: 0 28px 60px -30px rgba(60, 64, 130, 0.55);
+  --font-display: "Playfair Display", ui-serif, Georgia, serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-cream-100);
+  color: var(--color-ink-800);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  font-feature-settings: "kern";
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-display);
+  text-wrap: balance;
+}
+
+::selection {
+  background-color: var(--color-periwinkle-200);
+  color: var(--color-periwinkle-900);
+}
+
+/* ---- layout helpers -------------------------------------------------------- */
+.container-page {
+  margin-inline: auto;
+  width: 100%;
+  max-width: 80rem;
+  padding-inline: 1.25rem;
+}
+
+@media (min-width: 640px) {
+  .container-page {
+    padding-inline: 2rem;
+  }
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.75rem;
+  line-height: 1rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.22em;
+}
+
+/* ---- buttons --------------------------------------------------------------- */
+.btn,
+.btn-primary,
+.btn-accent,
+.btn-ghost {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 9999px;
+  padding: 0.875rem 1.75rem;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  font-weight: 600;
+  letter-spacing: 0.025em;
+  text-decoration: none;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: all 0.3s ease;
+}
+
+.btn:focus-visible,
+.btn-primary:focus-visible,
+.btn-accent:focus-visible,
+.btn-ghost:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 4px rgba(124, 131, 219, 0.3);
+}
+
+.btn-primary {
+  background-color: var(--color-periwinkle-500);
+  color: #fff;
+  box-shadow: var(--shadow-soft);
+}
+
+.btn-primary:hover {
+  background-color: var(--color-periwinkle-600);
+  transform: translateY(-2px);
+}
+
+.btn-accent {
+  background-color: var(--color-coral-500);
+  color: #fff;
+  box-shadow: var(--shadow-soft);
+}
+
+.btn-accent:hover {
+  background-color: var(--color-coral-600);
+  transform: translateY(-2px);
+}
+
+.btn-ghost {
+  border: 1px solid var(--color-periwinkle-200);
+  background-color: rgba(255, 255, 255, 0.7);
+  color: var(--color-periwinkle-700);
+}
+
+.btn-ghost:hover {
+  border-color: var(--color-periwinkle-400);
+  background-color: #fff;
+}
+
+/* ---- cards & forms --------------------------------------------------------- */
+.card {
+  border-radius: 1.5rem;
+  border: 1px solid rgba(233, 223, 202, 0.8);
+  background-color: rgba(255, 255, 255, 0.8);
+  padding: 1.75rem;
+  box-shadow: var(--shadow-soft);
+  backdrop-filter: blur(4px);
+}
+
+.field-label {
+  margin-bottom: 0.375rem;
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--color-ink-700);
+}
+
+.field-input {
+  width: 100%;
+  border-radius: 1rem;
+  border: 1px solid var(--color-cream-300);
+  background-color: var(--color-cream-50);
+  padding: 0.75rem 1rem;
+  color: var(--color-ink-800);
+  font-family: inherit;
+  font-size: 1rem;
+  transition: all 0.2s ease;
+  box-sizing: border-box;
+}
+
+.field-input::placeholder {
+  color: rgba(58, 58, 74, 0.4);
+}
+
+.field-input:focus {
+  border-color: var(--color-periwinkle-400);
+  background-color: #fff;
+  outline: none;
+  box-shadow: 0 0 0 4px var(--color-periwinkle-100);
+}
+
+/* ---- signature soundwave --------------------------------------------------- */
+.wave {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+}
+
+.wave-bar {
+  display: block;
+  width: 3px;
+  flex: none;
+  border-radius: 9999px;
+  background-color: currentColor;
+  transform-origin: center;
+  animation: wave-bounce 1.4s ease-in-out infinite;
+}
+
+@media (min-width: 640px) {
+  .wave-bar {
+    width: 4px;
+  }
+}
+
+@keyframes wave-bounce {
+  0%,
+  100% {
+    transform: scaleY(0.35);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+/* ---- scroll reveal --------------------------------------------------------- */
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: opacity, transform;
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+/* ---- intro splash ---------------------------------------------------------- */
+.intro-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  color: #fff;
+  background: linear-gradient(135deg, #7c83db, #5f64c4 45%, #3d4082);
+  transition: transform 0.8s cubic-bezier(0.76, 0, 0.24, 1);
+}
+
+.intro-overlay.intro-hide {
+  transform: translateY(-100%);
+}
+
+.intro-ring {
+  position: absolute;
+  height: 18rem;
+  width: 18rem;
+  border-radius: 9999px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  animation: intro-ring 2.2s ease-out infinite;
+}
+
+.intro-ring.delay {
+  animation-delay: 0.7s;
+}
+
+@keyframes intro-ring {
+  0% {
+    transform: scale(0.4);
+    opacity: 0.5;
+  }
+  100% {
+    transform: scale(1.8);
+    opacity: 0;
+  }
+}
+
+.intro-progress {
+  margin-top: 2rem;
+  height: 0.25rem;
+  width: 11rem;
+  overflow: hidden;
+  border-radius: 9999px;
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.intro-progress > span {
+  display: block;
+  height: 100%;
+  width: 0;
+  border-radius: 9999px;
+  background: #e7c266;
+  animation: intro-fill 1.8s ease-in-out forwards;
+}
+
+@keyframes intro-fill {
+  to {
+    width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .wave-bar,
+  .intro-ring,
+  .intro-progress > span {
+    animation: none;
+  }
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}

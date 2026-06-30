@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Contact Amplify Youth about a program, partnership, or how to get involved — a real student will read and reply." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300..700;1,9..40,400&family=Playfair+Display:ital,wght@0,500..800;1,500..600&display=swap" rel="stylesheet" />
+    <title>Contact — Amplify Youth</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="assets/tailwind-config.js"></script>
+    <link rel="stylesheet" href="assets/styles.css" />
+  </head>
+  <body class="flex min-h-screen flex-col">
+    <div id="site-header"></div>
+
+    <main class="flex-1">
+      <!-- Page hero -->
+      <section class="relative overflow-hidden bg-gradient-to-b from-periwinkle-100 via-cream-100 to-cream-100 pt-16 pb-24">
+        <svg class="pointer-events-none select-none absolute -top-6 left-0 h-56 w-full text-periwinkle-300/60" viewBox="0 0 1440 240" fill="none" aria-hidden="true">
+          <path d="M0,120 C160,40 320,200 480,120 C640,40 800,200 960,120 C1120,40 1280,200 1440,120" stroke="currentColor" stroke-width="2" stroke-linecap="round" opacity="0.5" />
+          <path d="M0,160 C160,80 320,240 480,160 C640,80 800,240 960,160 C1120,80 1280,240 1440,160" stroke="currentColor" stroke-width="2" stroke-linecap="round" opacity="0.3" />
+          <path d="M0,80 C160,0 320,160 480,80 C640,0 800,160 960,80 C1120,0 1280,160 1440,80" stroke="currentColor" stroke-width="2" stroke-linecap="round" opacity="0.25" />
+        </svg>
+        <div class="container-page relative">
+          <div class="reveal">
+            <p class="eyebrow text-periwinkle-600">Contact</p>
+            <h1 class="mt-4 max-w-3xl text-4xl font-bold leading-[1.05] text-ink-900 sm:text-5xl md:text-6xl">Let's start a conversation</h1>
+            <p class="mt-6 max-w-2xl text-lg leading-relaxed text-ink-700/85">Questions about a program, a partnership, or how to get involved? Send us a note — a real student will read it and reply.</p>
+          </div>
+        </div>
+        <div class="pointer-events-none absolute bottom-0 left-0 w-full text-cream-100">
+          <svg class="block w-full h-12" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path fill="currentColor" d="M0,64 C120,96 240,32 360,40 C480,48 600,112 720,112 C840,112 960,40 1080,32 C1200,24 1320,80 1440,72 L1440,120 L0,120 Z" /></svg>
+        </div>
+      </section>
+
+      <div class="container-page grid items-start gap-12 py-20 lg:grid-cols-[1.1fr_0.9fr]">
+        <!-- Contact form -->
+        <div class="reveal">
+          <div class="card" data-success-form>
+            <form class="space-y-5">
+              <div class="grid gap-5 sm:grid-cols-2">
+                <div><label class="field-label" for="c-name">Name</label><input id="c-name" class="field-input" placeholder="Your name" required /></div>
+                <div><label class="field-label" for="c-email">Email</label><input id="c-email" type="email" class="field-input" placeholder="you@email.com" required /></div>
+              </div>
+              <div>
+                <label class="field-label" for="c-type">Type of inquiry</label>
+                <select id="c-type" class="field-input">
+                  <option value="" disabled selected>Select an option…</option>
+                  <option>General question</option>
+                  <option>Join a program</option>
+                  <option>Become a mentor</option>
+                  <option>Partnership opportunity</option>
+                  <option>Donate or sponsor</option>
+                  <option>Media &amp; press</option>
+                  <option>Something else</option>
+                </select>
+              </div>
+              <div>
+                <label class="field-label" for="c-message">Message</label>
+                <textarea id="c-message" class="field-input min-h-36 resize-y" placeholder="How can we help?" required></textarea>
+              </div>
+              <button type="submit" class="btn-primary w-full">Send message <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6" /></svg></button>
+            </form>
+            <div data-success style="display:none" class="flex-col items-center py-10 text-center">
+              <span class="flex h-16 w-16 items-center justify-center rounded-2xl bg-periwinkle-100 text-periwinkle-600"><span class="wave h-8 text-periwinkle-500" data-bars="5"></span></span>
+              <h2 class="mt-5 font-display text-2xl font-semibold text-ink-900">Message sent!</h2>
+              <p class="mt-2 max-w-sm text-ink-700/80">Thanks for reaching out. We'll get back to you at the email you provided soon.</p>
+              <button type="button" data-reset class="mt-5 text-sm font-semibold text-periwinkle-600 hover:text-periwinkle-700">Send another message</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Side info -->
+        <div class="reveal" data-delay="0.1">
+          <div class="space-y-6">
+            <div class="card bg-gradient-to-br from-periwinkle-500 to-periwinkle-700 text-white">
+              <span class="wave h-12 text-white/80" data-bars="11"></span>
+              <h2 class="mt-5 font-display text-2xl font-semibold">Reach us directly</h2>
+              <p class="mt-2 text-periwinkle-100/90">Prefer email? Drop us a line anytime.</p>
+              <a href="mailto:hello@amplifyyouth.org" class="mt-4 inline-flex items-center gap-2 rounded-full bg-white/95 px-5 py-3 text-sm font-semibold text-periwinkle-700 transition hover:-translate-y-0.5">hello@amplifyyouth.org</a>
+              <p class="mt-5 text-sm text-periwinkle-100/70">United States  ·  India</p>
+            </div>
+
+            <div class="card">
+              <h3 class="font-display text-xl font-semibold text-ink-900">Follow along</h3>
+              <p class="mt-1 text-sm text-ink-700/70">See student voices in action across our channels.</p>
+              <div class="mt-5 grid grid-cols-2 gap-3">
+                <a href="https://instagram.com" target="_blank" rel="noreferrer" class="group flex items-center gap-3 rounded-2xl border border-cream-300 bg-cream-50 px-4 py-3 transition hover:border-periwinkle-300 hover:bg-white"><span class="flex h-9 w-9 items-center justify-center rounded-xl bg-periwinkle-100 text-periwinkle-600 transition group-hover:bg-periwinkle-500 group-hover:text-white"><span class="wave h-4" data-bars="3"></span></span><span class="leading-tight"><span class="block text-sm font-semibold text-ink-900">Instagram</span><span class="block text-xs text-ink-700/60">@amplifyyouth</span></span></a>
+                <a href="https://youtube.com" target="_blank" rel="noreferrer" class="group flex items-center gap-3 rounded-2xl border border-cream-300 bg-cream-50 px-4 py-3 transition hover:border-periwinkle-300 hover:bg-white"><span class="flex h-9 w-9 items-center justify-center rounded-xl bg-periwinkle-100 text-periwinkle-600 transition group-hover:bg-periwinkle-500 group-hover:text-white"><span class="wave h-4" data-bars="3"></span></span><span class="leading-tight"><span class="block text-sm font-semibold text-ink-900">YouTube</span><span class="block text-xs text-ink-700/60">Amplify Youth</span></span></a>
+                <a href="https://linkedin.com" target="_blank" rel="noreferrer" class="group flex items-center gap-3 rounded-2xl border border-cream-300 bg-cream-50 px-4 py-3 transition hover:border-periwinkle-300 hover:bg-white"><span class="flex h-9 w-9 items-center justify-center rounded-xl bg-periwinkle-100 text-periwinkle-600 transition group-hover:bg-periwinkle-500 group-hover:text-white"><span class="wave h-4" data-bars="3"></span></span><span class="leading-tight"><span class="block text-sm font-semibold text-ink-900">LinkedIn</span><span class="block text-xs text-ink-700/60">Amplify Youth</span></span></a>
+                <a href="https://tiktok.com" target="_blank" rel="noreferrer" class="group flex items-center gap-3 rounded-2xl border border-cream-300 bg-cream-50 px-4 py-3 transition hover:border-periwinkle-300 hover:bg-white"><span class="flex h-9 w-9 items-center justify-center rounded-xl bg-periwinkle-100 text-periwinkle-600 transition group-hover:bg-periwinkle-500 group-hover:text-white"><span class="wave h-4" data-bars="3"></span></span><span class="leading-tight"><span class="block text-sm font-semibold text-ink-900">TikTok</span><span class="block text-xs text-ink-700/60">@amplifyyouth</span></span></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <div id="site-footer"></div>
+    <script src="assets/site.js"></script>
+  </body>
+</html>
