@@ -8,7 +8,7 @@ It was converted from a former React + Vite app. Read `NOTES.md` for full contex
 - **Do NOT reintroduce a build system or framework** (no React, Vite, npm, bundlers)
   unless the user explicitly asks. Keep it plain HTML + CSS + vanilla JS.
 - **Keep links relative** (e.g. `about.html`, `assets/site.js`, `favicon.svg`). The
-  site is served from a subpath (`/amplify-youth/`) on GitHub Pages, so absolute
+  site is served from a subpath (`/elevatenextgen/`) on GitHub Pages, so absolute
   paths starting with `/` will break.
 - **Styling**: Tailwind utility classes come from the Play CDN configured in
   `assets/tailwind-config.js`. Reusable component styles live in `assets/styles.css`.
@@ -36,8 +36,8 @@ Hosted on GitHub Pages from `main` branch root. Pushing to `main` auto-deploys:
 git add . && git commit -m "..." && git push
 ```
 
-Live: <https://ankushc09.github.io/amplify-youth/> · Repo:
-<https://github.com/ankushc09/amplify-youth>
+Live: <https://ankushc09.github.io/elevatenextgen/> · Repo:
+<https://github.com/ankushc09/elevatenextgen>
 
 ## Things the user may ask next (see NOTES.md "TODO")
 

@@ -1,22 +1,20 @@
-/* Tailwind Play CDN configuration for Amplify Youth.
-   Loaded right after the Tailwind CDN script so the custom design tokens
-   (the same palette used in the original React build) are available to every
-   utility class on the page. */
+/* Tailwind Play CDN configuration for Elevate NextGen. */
 tailwind.config = {
   theme: {
     extend: {
       colors: {
+        /* Rose — primary brand pink (token kept as periwinkle for class compatibility) */
         periwinkle: {
-          50: "#f2f3fc",
-          100: "#e6e8f9",
-          200: "#ccd0f1",
-          300: "#aab1e8",
-          400: "#8b92e0",
-          500: "#7c83db",
-          600: "#5f64c4",
-          700: "#4c50a3",
-          800: "#3d4082",
-          900: "#2f3163",
+          50: "#fff5f8",
+          100: "#ffe8ef",
+          200: "#ffd0de",
+          300: "#f9a8c0",
+          400: "#f0789c",
+          500: "#e85a82",
+          600: "#d13d6a",
+          700: "#b02d56",
+          800: "#94284a",
+          900: "#7a243f",
         },
         coral: {
           50: "#fdf3f0",
@@ -47,10 +45,10 @@ tailwind.config = {
           600: "#a87a2f",
         },
         cream: {
-          50: "#fdfbf7",
-          100: "#faf6ef",
-          200: "#f3ecdf",
-          300: "#e9dfca",
+          50: "#fffdfb",
+          100: "#faf6f1",
+          200: "#f3ebe3",
+          300: "#e8ddd2",
         },
         ink: {
           700: "#3a3a4a",
@@ -63,8 +61,8 @@ tailwind.config = {
         sans: ['"DM Sans"', "ui-sans-serif", "system-ui", "sans-serif"],
       },
       boxShadow: {
-        soft: "0 18px 40px -22px rgba(60, 64, 130, 0.45)",
-        lift: "0 28px 60px -30px rgba(60, 64, 130, 0.55)",
+        soft: "0 10px 28px -14px rgba(209, 61, 106, 0.28)",
+        lift: "0 22px 44px -18px rgba(209, 61, 106, 0.35)",
       },
       spacing: {
         18: "4.5rem",

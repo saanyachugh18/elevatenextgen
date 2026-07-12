@@ -1,4 +1,4 @@
-# Project notes — Amplify Youth
+# Project notes — elevatenextgen.org
 
 A running summary of what this project is, how it's built, and how it's deployed.
 Keep this updated so anyone (or any future AI session, on any machine) can pick up
@@ -6,12 +6,12 @@ where we left off.
 
 ## What this is
 
-A **static HTML website** for Amplify Youth, a student-led nonprofit. It was
+A **static HTML website** for elevatenextgen.org, a student-led nonprofit. It was
 originally a React + Vite + Tailwind v4 + Framer Motion single-page app and was
 **converted to plain static HTML** so it runs with no build step.
 
-- Live site: <https://ankushc09.github.io/amplify-youth/>
-- Repo: <https://github.com/ankushc09/amplify-youth>
+- Live site: <https://ankushc09.github.io/elevatenextgen/>
+- Repo: <https://github.com/ankushc09/elevatenextgen>
 - Hosting: **GitHub Pages**, served from the `main` branch root (`/`).
 
 ## How it's structured
@@ -45,10 +45,10 @@ assets/
 - **Soundwave motif**: `<span class="wave" data-bars="N">` is filled with animated
   bars by `site.js`; height/color come from utility classes on the span.
 - **Interactivity in `site.js`**: scroll reveal (`.reveal` + IntersectionObserver),
-  count-up stats (`[data-counter]`), one-time intro splash (`#ay-intro`, sessionStorage),
+  count-up stats (`[data-counter]`), one-time intro splash (`#eng-intro`, sessionStorage),
   click-to-play videos (`[data-video]`), locked curriculum (`[data-locked]`),
   success-state forms (`[data-success-form]`), mobile menu, sticky-navbar scroll state.
-- All links are **relative** so the site works under the `/amplify-youth/` subpath.
+- All links are **relative** so the site works under the `/elevatenextgen/` subpath.
 
 ## Common tasks
 
@@ -71,7 +71,7 @@ git push
 
 ## Continuing on another machine
 
-`git clone https://github.com/ankushc09/amplify-youth.git`, then open `index.html`
+`git clone https://github.com/ankushc09/elevatenextgen.git`, then open `index.html`
 or run `python -m http.server 8000`. Nothing to install. NOTE: the Cursor chat
 history does **not** transfer between machines — this file and `AGENTS.md` are how
 context is carried forward.
@@ -80,5 +80,5 @@ context is carried forward.
 
 - Replace placeholder YouTube video IDs with real student speeches.
 - Connect the contact, board-application, and curriculum-unlock forms to a backend.
-- (Optional) custom domain (e.g. amplifyyouth.org) via GitHub Pages settings.
+- (Optional) custom domain (e.g. elevatenextgen.org) via GitHub Pages settings.
 - (Optional) self-host Tailwind/fonts if offline support is needed.

@@ -4,11 +4,11 @@
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Contact Amplify Youth about a program, partnership, or how to get involved — a real student will read and reply." />
+    <meta name="description" content="Contact Elevate NextGen about a program, partnership, or how to get involved — a real student will read and reply." />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300..700;1,9..40,400&family=Playfair+Display:ital,wght@0,500..800;1,500..600&display=swap" rel="stylesheet" />
-    <title>Contact — Amplify Youth</title>
+    <title>Contact — Elevate NextGen</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="assets/tailwind-config.js"></script>
     <link rel="stylesheet" href="assets/styles.css" />
@@ -42,12 +42,12 @@
           <div class="card" data-success-form>
             <form class="space-y-5">
               <div class="grid gap-5 sm:grid-cols-2">
-                <div><label class="field-label" for="c-name">Name</label><input id="c-name" class="field-input" placeholder="Your name" required /></div>
-                <div><label class="field-label" for="c-email">Email</label><input id="c-email" type="email" class="field-input" placeholder="you@email.com" required /></div>
+                <div><label class="field-label" for="c-name">Name</label><input id="c-name" name="name" class="field-input" placeholder="Your name" required /></div>
+                <div><label class="field-label" for="c-email">Email</label><input id="c-email" name="email" type="email" class="field-input" placeholder="you@email.com" required /></div>
               </div>
               <div>
                 <label class="field-label" for="c-type">Type of inquiry</label>
-                <select id="c-type" class="field-input">
+                <select id="c-type" name="inquiry_type" class="field-input" required>
                   <option value="" disabled selected>Select an option…</option>
                   <option>General question</option>
                   <option>Join a program</option>
@@ -60,7 +60,7 @@
               </div>
               <div>
                 <label class="field-label" for="c-message">Message</label>
-                <textarea id="c-message" class="field-input min-h-36 resize-y" placeholder="How can we help?" required></textarea>
+                <textarea id="c-message" name="message" class="field-input min-h-36 resize-y" placeholder="How can we help?" required></textarea>
               </div>
               <button type="submit" class="btn-primary w-full">Send message <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6" /></svg></button>
             </form>
@@ -80,7 +80,7 @@
               <span class="wave h-12 text-white/80" data-bars="11"></span>
               <h2 class="mt-5 font-display text-2xl font-semibold">Reach us directly</h2>
               <p class="mt-2 text-periwinkle-100/90">Prefer email? Drop us a line anytime.</p>
-              <a href="mailto:hello@amplifyyouth.org" class="mt-4 inline-flex items-center gap-2 rounded-full bg-white/95 px-5 py-3 text-sm font-semibold text-periwinkle-700 transition hover:-translate-y-0.5">hello@amplifyyouth.org</a>
+              <a href="mailto:contact.elevatenextgen@gmail.com" class="mt-4 inline-flex items-center gap-2 rounded-full bg-white/95 px-5 py-3 text-sm font-semibold text-periwinkle-700 transition hover:-translate-y-0.5">contact.elevatenextgen@gmail.com</a>
               <p class="mt-5 text-sm text-periwinkle-100/70">United States  ·  India</p>
             </div>
 
@@ -88,10 +88,10 @@
               <h3 class="font-display text-xl font-semibold text-ink-900">Follow along</h3>
               <p class="mt-1 text-sm text-ink-700/70">See student voices in action across our channels.</p>
               <div class="mt-5 grid grid-cols-2 gap-3">
-                <a href="https://instagram.com" target="_blank" rel="noreferrer" class="group flex items-center gap-3 rounded-2xl border border-cream-300 bg-cream-50 px-4 py-3 transition hover:border-periwinkle-300 hover:bg-white"><span class="flex h-9 w-9 items-center justify-center rounded-xl bg-periwinkle-100 text-periwinkle-600 transition group-hover:bg-periwinkle-500 group-hover:text-white"><span class="wave h-4" data-bars="3"></span></span><span class="leading-tight"><span class="block text-sm font-semibold text-ink-900">Instagram</span><span class="block text-xs text-ink-700/60">@amplifyyouth</span></span></a>
-                <a href="https://youtube.com" target="_blank" rel="noreferrer" class="group flex items-center gap-3 rounded-2xl border border-cream-300 bg-cream-50 px-4 py-3 transition hover:border-periwinkle-300 hover:bg-white"><span class="flex h-9 w-9 items-center justify-center rounded-xl bg-periwinkle-100 text-periwinkle-600 transition group-hover:bg-periwinkle-500 group-hover:text-white"><span class="wave h-4" data-bars="3"></span></span><span class="leading-tight"><span class="block text-sm font-semibold text-ink-900">YouTube</span><span class="block text-xs text-ink-700/60">Amplify Youth</span></span></a>
-                <a href="https://linkedin.com" target="_blank" rel="noreferrer" class="group flex items-center gap-3 rounded-2xl border border-cream-300 bg-cream-50 px-4 py-3 transition hover:border-periwinkle-300 hover:bg-white"><span class="flex h-9 w-9 items-center justify-center rounded-xl bg-periwinkle-100 text-periwinkle-600 transition group-hover:bg-periwinkle-500 group-hover:text-white"><span class="wave h-4" data-bars="3"></span></span><span class="leading-tight"><span class="block text-sm font-semibold text-ink-900">LinkedIn</span><span class="block text-xs text-ink-700/60">Amplify Youth</span></span></a>
-                <a href="https://tiktok.com" target="_blank" rel="noreferrer" class="group flex items-center gap-3 rounded-2xl border border-cream-300 bg-cream-50 px-4 py-3 transition hover:border-periwinkle-300 hover:bg-white"><span class="flex h-9 w-9 items-center justify-center rounded-xl bg-periwinkle-100 text-periwinkle-600 transition group-hover:bg-periwinkle-500 group-hover:text-white"><span class="wave h-4" data-bars="3"></span></span><span class="leading-tight"><span class="block text-sm font-semibold text-ink-900">TikTok</span><span class="block text-xs text-ink-700/60">@amplifyyouth</span></span></a>
+                <a href="https://instagram.com" target="_blank" rel="noreferrer" class="group flex items-center gap-3 rounded-2xl border border-cream-300 bg-cream-50 px-4 py-3 transition hover:border-periwinkle-300 hover:bg-white"><span class="flex h-9 w-9 items-center justify-center rounded-xl bg-periwinkle-100 text-periwinkle-600 transition group-hover:bg-periwinkle-500 group-hover:text-white"><span class="wave h-4" data-bars="3"></span></span><span class="leading-tight"><span class="block text-sm font-semibold text-ink-900">Instagram</span><span class="block text-xs text-ink-700/60">@elevatenextgen</span></span></a>
+                <a href="https://youtube.com" target="_blank" rel="noreferrer" class="group flex items-center gap-3 rounded-2xl border border-cream-300 bg-cream-50 px-4 py-3 transition hover:border-periwinkle-300 hover:bg-white"><span class="flex h-9 w-9 items-center justify-center rounded-xl bg-periwinkle-100 text-periwinkle-600 transition group-hover:bg-periwinkle-500 group-hover:text-white"><span class="wave h-4" data-bars="3"></span></span><span class="leading-tight"><span class="block text-sm font-semibold text-ink-900">YouTube</span><span class="block text-xs text-ink-700/60">Elevate NextGen</span></span></a>
+                <a href="https://linkedin.com" target="_blank" rel="noreferrer" class="group flex items-center gap-3 rounded-2xl border border-cream-300 bg-cream-50 px-4 py-3 transition hover:border-periwinkle-300 hover:bg-white"><span class="flex h-9 w-9 items-center justify-center rounded-xl bg-periwinkle-100 text-periwinkle-600 transition group-hover:bg-periwinkle-500 group-hover:text-white"><span class="wave h-4" data-bars="3"></span></span><span class="leading-tight"><span class="block text-sm font-semibold text-ink-900">LinkedIn</span><span class="block text-xs text-ink-700/60">Elevate NextGen</span></span></a>
+                <a href="https://tiktok.com" target="_blank" rel="noreferrer" class="group flex items-center gap-3 rounded-2xl border border-cream-300 bg-cream-50 px-4 py-3 transition hover:border-periwinkle-300 hover:bg-white"><span class="flex h-9 w-9 items-center justify-center rounded-xl bg-periwinkle-100 text-periwinkle-600 transition group-hover:bg-periwinkle-500 group-hover:text-white"><span class="wave h-4" data-bars="3"></span></span><span class="leading-tight"><span class="block text-sm font-semibold text-ink-900">TikTok</span><span class="block text-xs text-ink-700/60">@elevatenextgen</span></span></a>
               </div>
             </div>
           </div>

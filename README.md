@@ -1,6 +1,6 @@
-# Amplify Youth
+# elevatenextgen.org
 
-A professional, warm, and youthful website for **Amplify Youth** — a student-led
+A professional, warm, and youthful website for **elevatenextgen.org** — a student-led
 nonprofit founded by Saanya that helps young people find their voice through
 public speaking, career readiness mentorship, and a girls' empowerment program
 reaching students from the local community to India.
@@ -26,7 +26,7 @@ This is a **static HTML website** — no build step required.
 | Gold | warm gold | Highlights |
 | Cream | soft off-white | Page background |
 
-The signature visual motif is a **soundwave / waveform** (a nod to "Amplify"),
+The signature visual motif is a **soundwave / waveform** (a nod to elevating every voice),
 used as an animated equalizer, section dividers, and faint background texture.
 Colors, fonts, and shadows live in `assets/tailwind-config.js`; component styles
 and animations live in `assets/styles.css`.
@@ -43,7 +43,7 @@ and animations live in `assets/styles.css`.
 
 The three programs are **Impactful Speakers** (public speaking, ages 9–12),
 **The Professional Bridge** (career readiness for high schoolers), and
-**Amplify India** (monthly Zoom sessions for girls in India).
+**Elevate India** (monthly Zoom sessions for girls in India).
 
 ## Getting started
 
@@ -60,14 +60,14 @@ python -m http.server 8000   # then visit http://localhost:8000
 
 ## Continuing development on another machine
 
-The project is hosted at <https://github.com/ankushc09/amplify-youth> and deployed
-via GitHub Pages at <https://ankushc09.github.io/amplify-youth/>.
+The project is hosted at <https://github.com/ankushc09/elevatenextgen> and deployed
+via GitHub Pages at <https://ankushc09.github.io/elevatenextgen/>.
 
 On a new computer (with git installed):
 
 ```bash
-git clone https://github.com/ankushc09/amplify-youth.git
-cd amplify-youth
+git clone https://github.com/ankushc09/elevatenextgen.git
+cd elevatenextgen
 ```
 
 Open `index.html` or run `python -m http.server 8000`. There is nothing to install.
